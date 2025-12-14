@@ -1,0 +1,25 @@
+{
+  "filesystem": {
+    "type": "local",
+    "base_path": "/c/Users/diogo/testes"
+  },
+  "auth": {
+    "type": "basic",
+    "username_env": "FP_USER",
+    "password_env": "FP_PASS"
+  },
+  "source": {
+    "type": "api",
+    "name": "footprint",
+    "store_metadata": true,
+    "ingest_date" : "2025-12-15",
+    "endpoints": [
+      {
+        "name": "countries",
+        "url": "https://api.footprintnetwork.org/v1/countries",
+        "method": "GET",
+        "timeout_s": 20
+      }
+    ]
+  }
+}
